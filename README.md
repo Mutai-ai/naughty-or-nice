@@ -4,7 +4,7 @@ An interactive Christmas web game I made for my friends and family in December 2
 
 Type your name, let the North Pole machine scan you, and find out what Santa knows. (Spoiler: nobody is innocent.)
 
-**Play the demo:** https://YOUR-USERNAME.github.io/naughty-or-nice/
+**Play the demo:** https://Mutai-ai.github.io/naughty-or-nice/
 
 ## What it does
 
