@@ -36,4 +36,4 @@ The idea, design decisions, testing and launch are mine. The code was written wi
 - Santa's voice: computer-generated with the open Kokoro voice model
 - Fonts: Lilita One and Nunito, from Google Fonts
 
-Made by Aron M.
+Made by Aron Mutai.
